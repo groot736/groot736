@@ -1,0 +1,44 @@
+[
+  {
+    "repo": "Seatline",
+    "slug": "seatline",
+    "folder": "web",
+    "commit": "1d10fd175d85f3ae877bb9c8668c281f73859f37"
+  },
+  {
+    "repo": "BurstSort",
+    "slug": "burstsort",
+    "folder": ".",
+    "commit": "d79b6af34b8d60314aed416c70a8c070bf7a6a95"
+  },
+  {
+    "repo": "college-finder",
+    "slug": "colleges",
+    "folder": "frontend/public/studio",
+    "commit": "6e8bb370fcd898e15af98b925aeb9175720ce0a8"
+  },
+  {
+    "repo": "smart-library-manager",
+    "slug": "unilib",
+    "folder": "apps/web/public/studio",
+    "commit": "28c574c3652e575a9d0a82903d4cf0146c92b170"
+  },
+  {
+    "repo": "music-app",
+    "slug": "pulseplay",
+    "folder": "public/studio",
+    "commit": "7b154e5bfeb1e4b640229509942b28faf2020654"
+  },
+  {
+    "repo": "Shifra-2.O",
+    "slug": "shifra",
+    "folder": "public/studio",
+    "commit": "61d7ca39015cd799050c0037e5b84f2575afb132"
+  },
+  {
+    "repo": "deepfake-detector",
+    "slug": "frames",
+    "folder": "frontend/public/studio",
+    "commit": "7eee9a93ba894327db391180b2a84f278d746d2d"
+  }
+]

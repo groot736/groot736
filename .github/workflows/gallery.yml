@@ -1,0 +1,50 @@
+name: Project gallery
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['showcase/**', '.github/workflows/gallery.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: portfolio-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm install --no-save --ignore-scripts motion@12.23.24 playwright-core@1.55.0
+      - run: python3 showcase/build.py
+      - name: Test all seven demos in desktop and mobile Chrome
+        run: |
+          python3 -m http.server 8080 --bind 127.0.0.1 --directory _site &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --retry 5 --retry-connrefused --fail --silent http://127.0.0.1:8080/ -o /dev/null
+          node showcase/check.mjs
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v4
