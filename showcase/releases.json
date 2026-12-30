@@ -3,13 +3,13 @@
     "repo": "Seatline",
     "slug": "seatline",
     "folder": "web",
-    "commit": "1d10fd175d85f3ae877bb9c8668c281f73859f37"
+    "commit": "5b1a0692d771bad645a7e59515299cc89773fc83"
   },
   {
     "repo": "BurstSort",
     "slug": "burstsort",
     "folder": ".",
-    "commit": "d79b6af34b8d60314aed416c70a8c070bf7a6a95"
+    "commit": "db1642f40f248ee9d73aff1df2285560e086b80b"
   },
   {
     "repo": "college-finder",
@@ -21,7 +21,7 @@
     "repo": "smart-library-manager",
     "slug": "unilib",
     "folder": "apps/web/public/studio",
-    "commit": "28c574c3652e575a9d0a82903d4cf0146c92b170"
+    "commit": "065cf8520fbfbc02f8fcd64340cb5273aa82661d"
   },
   {
     "repo": "music-app",

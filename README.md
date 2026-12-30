@@ -8,15 +8,15 @@ I build web apps for campus life and tools for photographers. Two problems I’v
 
 | [Seatline](https://github.com/groot736/Seatline) | [BurstSort](https://github.com/groot736/BurstSort) |
 | :--- | :--- |
-| [![Seatline workshop booking](https://raw.githubusercontent.com/groot736/Seatline/main/preview.jpg)](https://groot736.github.io/groot736/seatline/) | [![BurstSort photo contact sheet](https://raw.githubusercontent.com/groot736/BurstSort/main/preview.jpg)](https://groot736.github.io/groot736/burstsort/) |
-| **Reservation system** · The Python service uses SQLite transactions to hold up to four seats together. The race test sends 24 requests for one seat. | **Photo review** · A Web Worker groups images by visual similarity. Compare focus scores and export a shortlist for the Python copy tool. |
-| [Try a browser booking ↗](https://groot736.github.io/groot736/seatline/) · [Concurrency tests](https://github.com/groot736/Seatline/blob/main/test_booking.py) | [Review sample photos ↗](https://groot736.github.io/groot736/burstsort/) · [Grouping code](https://github.com/groot736/BurstSort/blob/main/analysis.mjs) |
+| [![Seatline workshop booking](https://raw.githubusercontent.com/groot736/Seatline/main/preview.jpg)](https://campus-lab-groot736.auralbasin4.chatgpt.site/seatline/) | [![BurstSort photo contact sheet](https://raw.githubusercontent.com/groot736/BurstSort/main/preview.jpg)](https://groot736.github.io/groot736/burstsort/) |
+| **Reservation system** · PostgreSQL transactions and short Redis leases guard group bookings. A race test checks that 24 requests produce a single winner. | **Photo review** · A Web Worker groups images by visual similarity. Compare originals, restore a review and save the selected photos in a ZIP. |
+| [Book a sample seat ↗](https://campus-lab-groot736.auralbasin4.chatgpt.site/seatline/) · [Concurrency tests](https://github.com/groot736/Seatline/blob/main/check_shared.py) | [Review sample photos ↗](https://groot736.github.io/groot736/burstsort/) · [Grouping code](https://github.com/groot736/BurstSort/blob/main/analysis.mjs) |
 
 ## More projects
 
 | Source | What you can try | Demo |
 | --- | --- | --- |
-| [UniLib AI](https://github.com/groot736/smart-library-manager) | Search a sample library and manage book holds. | [Reading room ↗](https://groot736.github.io/groot736/unilib/) |
+| [UniLib AI](https://github.com/groot736/smart-library-manager) | Reserve, borrow, renew and return sample books. | [Reading room ↗](https://campus-lab-groot736.auralbasin4.chatgpt.site/unilib/) |
 | [CollegeFinder](https://github.com/groot736/college-finder) | Filter a sample directory and save a shortlist by city and budget. | [College search ↗](https://groot736.github.io/groot736/colleges/) |
 | [PulsePlay](https://github.com/groot736/music-app) | Play an instrumental preview or queue local audio files. | [Music player ↗](https://groot736.github.io/groot736/pulseplay/) |
 | [Shifra](https://github.com/groot736/Shifra-2.O) | Use text or voice commands for arithmetic, notes and time. | [Assistant ↗](https://groot736.github.io/groot736/shifra/) |
@@ -24,4 +24,4 @@ I build web apps for campus life and tools for photographers. Two problems I’v
 
 **Tools I use** &nbsp; TypeScript · React · Node.js · Python · PostgreSQL · MongoDB · Docker · Linux
 
-The demos run in your browser. Each repository includes setup instructions for the full project.
+Seatline and UniLib share a [live sample database](https://github.com/groot736/groot736/tree/main/campus). Their full PostgreSQL services run with Docker Compose. BurstSort processes photos on your device.

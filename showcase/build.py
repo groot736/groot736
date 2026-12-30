@@ -22,7 +22,7 @@ files = {
     'colleges':['catalog.js'],
     'unilib':['catalog.js'],
     'pulseplay':['dusk.mp3'],
-    'burstsort':['analysis.mjs','worker.mjs','samples.mjs']
+    'burstsort':['archive.mjs','analysis.mjs','worker.mjs','samples.mjs']
 }
 
 def copy_app(app):
