@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>BurstSort · Local photo review</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap bar">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="11" y="3" width="17" height="20" rx="4"/><path d="M6 9v15q0 4 4 4h11M15 17l3-4 3 3 2-2 2 3"/></svg>BurstSort</div>
+  <div class="actions">
+    <button id="example">Try sample set</button>
+    <button id="import">Import photos</button>
+    <input id="files" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden>
+  </div>
+</div></header>
+<main class="wrap">
+  <div class="bar intro"><div><p class="kicker">CONTACT SHEET &nbsp; / &nbsp; LOCAL ONLY</p>
+    <h1>Pick the keepers.</h1>
+    <p id="summary">Compare similar shots and export a shortlist. Originals stay on your device.</p>
+  </div><button id="export" class="accent" disabled>Export picks ↓</button></div>
+  <div id="settings" class="bar" hidden>
+    <div class="actions"><label for="radius">Match distance</label><input type="range" id="radius" min="0" max="30" value="12"><output id="value" for="radius">12 bits</output></div>
+    <div class="actions"><button id="reset">Use focus scores</button><button id="clear">Clear set</button></div>
+  </div>
+  <p id="info" role="status"></p>
+  <section id="drop">
+    <svg viewBox="0 0 128 104" aria-hidden="true" fill="#262a2f" stroke="#858990" stroke-width="2">
+      <rect x="11" y="22" width="68" height="66" rx="6" transform="rotate(-14 45 55)"/>
+      <rect x="50" y="22" width="68" height="66" rx="6" transform="rotate(14 84 55)"/>
+      <rect x="29" y="11" width="70" height="72" rx="6" stroke="#ffc360"/>
+      <path d="M37 67L56 41L68 57L77 47L91 67Z" stroke="none" fill="#ffc360"/>
+      <circle cx="78" cy="31" r="6" fill="#ffc360" stroke="none"/>
+    </svg>
+    <h2>Drop a burst here</h2>
+    <p>JPEG, PNG or WebP · Up to 300 files, 32 MiB each</p>
+    <button id="browse" class="accent">Choose photos</button>
+  </section>
+  <section id="gallery" aria-label="Photo groups"></section>
+  <footer>Each group starts with the highest focus score. Click a frame to change the pick. A larger distance groups more shots together and resets your picks.</footer>
+</main>
+<script type="module" src="app.mjs"></script>
+</html>
