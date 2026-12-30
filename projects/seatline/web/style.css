@@ -1,0 +1,55 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5ef;color:#162e25;font:16px/1.5 system-ui,sans-serif}
+.wrap{width:min(1110px,92%);margin:auto}
+.bar,.brand,.legend,#picks{display:flex;align-items:center;justify-content:space-between}
+header{background:#132b22;color:white;padding:17px 0}
+.brand{gap:10px;font-size:22px;font-weight:750;letter-spacing:-1px}
+svg{width:33px}
+#sync{display:flex;align-items:center;gap:9px;color:#d4ded7;font-size:13px}
+#sync:before{content:'';width:7px;height:7px;border-radius:50%;background:#ffbe68}
+#sync.live:before{background:#dbfc85}
+main.wrap{padding:42px 0}
+p,h1,h2{margin:0}
+.eyebrow,.stage,#count{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:1.4px;text-transform:uppercase;color:#47705a}
+h1{font:normal clamp(40px,5vw,66px)/1.1 Georgia,serif;letter-spacing:-.055em;margin:7px 0 10px}
+h2{font-size:21px;letter-spacing:-.6px}
+.sub,.legend,.foot{color:#596b61}
+.layout{display:grid;grid-template-columns:1fr 335px;align-items:start;gap:24px;margin-top:31px}
+section{border-radius:20px}
+.map{background:white;padding:27px 32px 30px;border:1px solid #dde4da}
+#count{letter-spacing:0;background:#eff5ea;padding:6px 12px;border-radius:20px;text-transform:none}
+.stage{margin:30px auto 27px;text-align:center;padding:9px 0 12px;max-width:78%;letter-spacing:4px;background:linear-gradient(#e8ede8,white);border-top:3px solid #7d9485;border-radius:50% 50% 0 0 / 25% 25% 0 0;font-size:10px}
+#grid{display:grid;grid-template-columns:repeat(5,1fr) .55fr repeat(5,1fr);gap:12px;max-width:568px;margin:auto}
+button{font:inherit;font-weight:600;cursor:pointer;border:none}
+button:disabled{cursor:default}
+button:focus-visible{outline:3px solid #498cff;outline-offset:2px}
+#grid button,.legend span:before{
+  background:#f2f6f1;color:#254838;border:1px solid #cddbd1;border-bottom-width:3px;border-radius:9px 9px 6px 6px;
+  padding:0;font-size:13px;letter-spacing:-.1px;aspect-ratio:1.12
+}
+#grid button:nth-child(10n+6){grid-column:7}
+#grid button.booked,.legend span:nth-child(4):before{background:#e8ebea;border-color:#e8ebea;color:#8d9992}
+#grid button.held,.legend span:nth-child(3):before{background:#ffebcb;border-color:#e3bd80;color:#80551a}
+#grid button.mine,.legend span:nth-child(2):before{background:#d4fa72;border-color:#9dc443;color:#183322}
+#grid button:enabled:hover{border-color:#276a45}
+.legend{max-width:480px;margin:31px auto 0;gap:10px;font-size:13px;flex-wrap:wrap}
+.legend span:before{display:inline-block;content:'';width:13px;border-radius:4px;vertical-align:-2px;margin-right:7px}
+.pass{position:relative;overflow:hidden;background:#173629;color:#fff;padding:30px}
+.pass .eyebrow{color:#d5fa87}
+.pass h2{font-size:26px;margin:12px 0 5px}
+#details,.summary,#notice{color:#c4d6cb;font-size:14px}
+#picks{justify-content:flex-start;gap:9px;margin:20px 0 10px;min-height:42px}
+#picks span{padding:8px 12px;background:#305342;border-radius:9px;font-weight:650}
+#clock{color:#dbfc85;font:600 19px ui-monospace,monospace}
+.cut{margin:26px -30px 22px;border-top:2px dashed #446453;position:relative}
+.cut:before,.cut:after{position:absolute;content:'';width:24px;height:24px;top:-13px;left:-12px;border-radius:50%;background:#f3f5ef}
+.cut:after{right:-12px;left:auto}
+.summary strong{font-size:20px;color:white}
+.pass button{width:100%;border-radius:10px;padding:13px 5px;margin-top:18px;background:#dbfc85;color:#142a21}
+.pass button:hover:enabled{filter:brightness(1.1)}
+.pass button:disabled{opacity:.55}
+#release{margin-top:8px;padding:6px;background:transparent;color:white}
+#notice:not(:empty){padding-top:12px;color:#ffcd90}
+.foot{font-size:13px;text-align:center;margin-top:16px}
+@media(max-width:940px){.layout{grid-template-columns:1fr}main.wrap{max-width:740px}#grid{gap:1.2vw}}
+@media(max-width:600px){.map{padding:16px 12px 22px}.legend{font-size:11px;gap:5px}.legend span:before{width:10px;margin-right:4px}#grid{gap:1vw}#grid button{font-size:clamp(9px,2.5vw,13px);border-radius:5px;aspect-ratio:.86}.sub{font-size:14px}main.wrap{padding:24px 0}.stage{margin:20px auto 13px}.layout{margin-top:23px;gap:16px}.pass{padding:24px}.wrap{width:94%}}

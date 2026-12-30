@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seatline · Workshop seating</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+<header><div class="wrap bar">
+  <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#dbfc85"/><path d="M10 13h16M10 18h11M10 23h6" fill="none" stroke="#14271d" stroke-width="3.6" stroke-linecap="round"/></svg>Seatline</div>
+  <small id="sync">Connecting</small>
+</div></header>
+<main class="wrap">
+  <p class="eyebrow">Campus workshop &nbsp; / &nbsp; Photography</p>
+  <h1>Light after dark</h1>
+  <p class="sub">Night photography lab &nbsp; · &nbsp; Studio 01 &nbsp; · &nbsp; 6:30 PM &nbsp; · &nbsp; Free entry</p>
+  <div class="layout">
+    <section class="map">
+      <div class="bar"><h2>Seat map</h2><span id="count"></span></div>
+      <div class="stage">STAGE</div>
+      <div id="grid" aria-label="Choose seats"></div>
+      <div class="legend"><span>Available</span><span>Yours</span><span>On hold</span><span>Booked</span></div>
+    </section>
+    <aside>
+      <section class="pass">
+        <p class="eyebrow" id="step">01 &nbsp; / &nbsp; Selection</p>
+        <h2 id="heading">Choose seats</h2>
+        <p id="details"></p>
+        <div id="picks"></div>
+        <div id="clock"></div>
+        <div class="cut"></div>
+        <div class="bar summary"><span id="total">0 seats</span><strong>Free</strong></div>
+        <button id="primary" disabled>Hold seats</button>
+        <button id="release" hidden>Release hold</button>
+        <p id="notice" role="status"></p>
+      </section>
+      <p class="foot">Local demo &nbsp; · &nbsp; No payment required</p>
+    </aside>
+  </div>
+</main>
+<script src="/app.js" defer></script>
+</html>
